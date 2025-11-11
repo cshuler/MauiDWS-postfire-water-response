@@ -1,8 +1,6 @@
 # MauiDWS-postfire-water-response
 Dataset and analysis code for Maui Department of Water Supply sampling results, VOC detections, and associated interview-based insights collected after the 2023 wildfires.
 
-# MauiDWS-postfire-water-response
-
 This repository contains data, analysis code, and qualitative materials developed for the project *“Responding to Drinking Water Contamination Following Urban Wildfires: A Case Study from Maui.”* The work integrates chemical sampling data from the Maui Department of Water Supply (DWS) with interview-based insights to document the water system response and recovery following the August 2023 Maui wildfires.
 
 ## Contents
