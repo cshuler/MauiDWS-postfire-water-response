@@ -1,0 +1,687 @@
+,Sample ID,Chemical,Measured Value (ppb),Limit Type,Limit Value (ppb)
+0,10-25-24-KDP-17,Chloromethane (methyl chloride),66.8527,EPA MCL,5.0
+1,12-13-23-JI-03,Chloroethene (vinyl chloride),1.6691,EPA MCLG,0.0
+2,08-16-CKS-6,Trichloromethane (chloroform),21.092,MDH Chronic,20.0
+3,08-16-CKS-6,Trichloromethane (chloroform),21.092,MDH Sub-Chronic,20.0
+4,08-16-CKS-10,Trichloromethane (chloroform),28.868,MDH Chronic,20.0
+5,08-16-CKS-10,Trichloromethane (chloroform),28.868,MDH Sub-Chronic,20.0
+6,08-16-CKS-11,Trichloromethane (chloroform),22.495,MDH Chronic,20.0
+7,08-16-CKS-11,Trichloromethane (chloroform),22.495,MDH Sub-Chronic,20.0
+8,08-23-CKS-22,Trichloromethane (chloroform),25.3836,MDH Chronic,20.0
+9,08-23-CKS-22,Trichloromethane (chloroform),25.3836,MDH Sub-Chronic,20.0
+10,08-23-CKS-23,Trichloromethane (chloroform),26.4337,MDH Chronic,20.0
+11,08-23-CKS-23,Trichloromethane (chloroform),26.4337,MDH Sub-Chronic,20.0
+12,08-25-CKS-32,Trichloromethane (chloroform),23.8827,MDH Chronic,20.0
+13,08-25-CKS-32,Trichloromethane (chloroform),23.8827,MDH Sub-Chronic,20.0
+14,08-25-CKS-33,Trichloromethane (chloroform),27.1288,MDH Chronic,20.0
+15,08-25-CKS-33,Trichloromethane (chloroform),27.1288,MDH Sub-Chronic,20.0
+16,08-25-CKS-35,Trichloromethane (chloroform),33.4709,MDH Chronic,20.0
+17,08-25-CKS-35,Trichloromethane (chloroform),33.4709,MDH Sub-Chronic,20.0
+18,08-29-CKS-41,Trichloromethane (chloroform),50.3204,MDH Chronic,20.0
+19,08-29-CKS-41,Trichloromethane (chloroform),50.3204,MDH Sub-Chronic,20.0
+20,08-29-CKS-42,Trichloromethane (chloroform),41.1086,MDH Chronic,20.0
+21,08-29-CKS-42,Trichloromethane (chloroform),41.1086,MDH Sub-Chronic,20.0
+22,08-29-CKS-43,Trichloromethane (chloroform),41.8076,MDH Chronic,20.0
+23,08-29-CKS-43,Trichloromethane (chloroform),41.8076,MDH Sub-Chronic,20.0
+24,08-29-CKS-51,Trichloromethane (chloroform),29.6559,MDH Chronic,20.0
+25,08-29-CKS-51,Trichloromethane (chloroform),29.6559,MDH Sub-Chronic,20.0
+26,08-29-CKS-52,Trichloromethane (chloroform),47.8843,MDH Chronic,20.0
+27,08-29-CKS-52,Trichloromethane (chloroform),47.8843,MDH Sub-Chronic,20.0
+28,08-29-CKS-53,Trichloromethane (chloroform),24.1796,MDH Chronic,20.0
+29,08-29-CKS-53,Trichloromethane (chloroform),24.1796,MDH Sub-Chronic,20.0
+30,08-29-CKS-54,Trichloromethane (chloroform),26.5723,MDH Chronic,20.0
+31,08-29-CKS-54,Trichloromethane (chloroform),26.5723,MDH Sub-Chronic,20.0
+32,08-29-CKS-55,Trichloromethane (chloroform),31.8395,MDH Chronic,20.0
+33,08-29-CKS-55,Trichloromethane (chloroform),31.8395,MDH Sub-Chronic,20.0
+34,8-30-23-kellie-1,Trichloromethane (chloroform),38.214,MDH Chronic,20.0
+35,8-30-23-kellie-1,Trichloromethane (chloroform),38.214,MDH Sub-Chronic,20.0
+36,8-30-23-kellie-2,Trichloromethane (chloroform),28.7934,MDH Chronic,20.0
+37,8-30-23-kellie-2,Trichloromethane (chloroform),28.7934,MDH Sub-Chronic,20.0
+38,8-30-23-kellie-3,Trichloromethane (chloroform),86.2655,MDH Chronic,20.0
+39,8-30-23-kellie-3,Trichloromethane (chloroform),86.2655,MDH Sub-Chronic,20.0
+40,8-30-23-kellie-3,Trichloromethane (chloroform),86.2655,EPA MCLG,70.0
+41,8-30-23-kellie-4,Trichloromethane (chloroform),52.5739,MDH Chronic,20.0
+42,8-30-23-kellie-4,Trichloromethane (chloroform),52.5739,MDH Sub-Chronic,20.0
+43,8-30-23-kellie-6,Trichloromethane (chloroform),47.9583,MDH Chronic,20.0
+44,8-30-23-kellie-6,Trichloromethane (chloroform),47.9583,MDH Sub-Chronic,20.0
+45,9-1-23-Kellie-1,Trichloromethane (chloroform),43.7588,MDH Chronic,20.0
+46,9-1-23-Kellie-1,Trichloromethane (chloroform),43.7588,MDH Sub-Chronic,20.0
+47,9-1-23-Kellie-2,Trichloromethane (chloroform),22.0473,MDH Chronic,20.0
+48,9-1-23-Kellie-2,Trichloromethane (chloroform),22.0473,MDH Sub-Chronic,20.0
+49,9-1-23-Kellie-3,Trichloromethane (chloroform),55.0339,MDH Chronic,20.0
+50,9-1-23-Kellie-3,Trichloromethane (chloroform),55.0339,MDH Sub-Chronic,20.0
+51,9-8-KDP-1,Trichloromethane (chloroform),47.9921,MDH Chronic,20.0
+52,9-8-KDP-1,Trichloromethane (chloroform),47.9921,MDH Sub-Chronic,20.0
+53,9-8-KDP-2,Trichloromethane (chloroform),31.3874,MDH Chronic,20.0
+54,9-8-KDP-2,Trichloromethane (chloroform),31.3874,MDH Sub-Chronic,20.0
+55,9-8-KDP-3,Trichloromethane (chloroform),32.4315,MDH Chronic,20.0
+56,9-8-KDP-3,Trichloromethane (chloroform),32.4315,MDH Sub-Chronic,20.0
+57,9-8-KDP-4,Trichloromethane (chloroform),34.4919,MDH Chronic,20.0
+58,9-8-KDP-4,Trichloromethane (chloroform),34.4919,MDH Sub-Chronic,20.0
+59,09-11-KDP-1,Trichloromethane (chloroform),20.0432,MDH Chronic,20.0
+60,09-11-KDP-1,Trichloromethane (chloroform),20.0432,MDH Sub-Chronic,20.0
+61,09-11-KDP-2,Trichloromethane (chloroform),37.7502,MDH Chronic,20.0
+62,09-11-KDP-2,Trichloromethane (chloroform),37.7502,MDH Sub-Chronic,20.0
+63,09-11-KDP-3,Trichloromethane (chloroform),22.5192,MDH Chronic,20.0
+64,09-11-KDP-3,Trichloromethane (chloroform),22.5192,MDH Sub-Chronic,20.0
+65,9-12-CKS-1,Trichloromethane (chloroform),38.878,MDH Chronic,20.0
+66,9-12-CKS-1,Trichloromethane (chloroform),38.878,MDH Sub-Chronic,20.0
+67,9-12-CKS-2,Trichloromethane (chloroform),37.0073,MDH Chronic,20.0
+68,9-12-CKS-2,Trichloromethane (chloroform),37.0073,MDH Sub-Chronic,20.0
+69,9-12-CKS-3,Trichloromethane (chloroform),34.6152,MDH Chronic,20.0
+70,9-12-CKS-3,Trichloromethane (chloroform),34.6152,MDH Sub-Chronic,20.0
+71,9-12-CKS-4,Trichloromethane (chloroform),28.3397,MDH Chronic,20.0
+72,9-12-CKS-4,Trichloromethane (chloroform),28.3397,MDH Sub-Chronic,20.0
+73,9-14-Cks-1,Trichloromethane (chloroform),21.0227,MDH Chronic,20.0
+74,9-14-Cks-1,Trichloromethane (chloroform),21.0227,MDH Sub-Chronic,20.0
+75,9-14-Cks-3,Trichloromethane (chloroform),20.8773,MDH Chronic,20.0
+76,9-14-Cks-3,Trichloromethane (chloroform),20.8773,MDH Sub-Chronic,20.0
+77,9-14-CKS-4,Trichloromethane (chloroform),44.1945,MDH Chronic,20.0
+78,9-14-CKS-4,Trichloromethane (chloroform),44.1945,MDH Sub-Chronic,20.0
+79,9-14-Cks-5,Trichloromethane (chloroform),24.7314,MDH Chronic,20.0
+80,9-14-Cks-5,Trichloromethane (chloroform),24.7314,MDH Sub-Chronic,20.0
+81,09-14-Cks-6,Trichloromethane (chloroform),30.8509,MDH Chronic,20.0
+82,09-14-Cks-6,Trichloromethane (chloroform),30.8509,MDH Sub-Chronic,20.0
+83,9-14-CKS-8,Trichloromethane (chloroform),26.6203,MDH Chronic,20.0
+84,9-14-CKS-8,Trichloromethane (chloroform),26.6203,MDH Sub-Chronic,20.0
+85,09-14-KDP-2,Trichloromethane (chloroform),28.663,MDH Chronic,20.0
+86,09-14-KDP-2,Trichloromethane (chloroform),28.663,MDH Sub-Chronic,20.0
+87,09-14-KDP-5,Trichloromethane (chloroform),38.2884,MDH Chronic,20.0
+88,09-14-KDP-5,Trichloromethane (chloroform),38.2884,MDH Sub-Chronic,20.0
+89,09-18-KDP-1,Trichloromethane (chloroform),27.6707,MDH Chronic,20.0
+90,09-18-KDP-1,Trichloromethane (chloroform),27.6707,MDH Sub-Chronic,20.0
+91,09-19-KDP-1,Trichloromethane (chloroform),71.403,MDH Chronic,20.0
+92,09-19-KDP-1,Trichloromethane (chloroform),71.403,MDH Sub-Chronic,20.0
+93,09-19-KDP-1,Trichloromethane (chloroform),71.403,EPA MCLG,70.0
+94,09-22-KDP-7,Trichloromethane (chloroform),74.2369,MDH Chronic,20.0
+95,09-22-KDP-7,Trichloromethane (chloroform),74.2369,MDH Sub-Chronic,20.0
+96,09-22-KDP-7,Trichloromethane (chloroform),74.2369,EPA MCLG,70.0
+97,09-25-KDP-3,Trichloromethane (chloroform),31.2233,MDH Chronic,20.0
+98,09-25-KDP-3,Trichloromethane (chloroform),31.2233,MDH Sub-Chronic,20.0
+99,09-26-JI-1,Trichloromethane (chloroform),39.3599,MDH Chronic,20.0
+100,09-26-JI-1,Trichloromethane (chloroform),39.3599,MDH Sub-Chronic,20.0
+101,09-26-JI-3,Trichloromethane (chloroform),35.7749,MDH Chronic,20.0
+102,09-26-JI-3,Trichloromethane (chloroform),35.7749,MDH Sub-Chronic,20.0
+103,09-26-JI-4,Trichloromethane (chloroform),35.4002,MDH Chronic,20.0
+104,09-26-JI-4,Trichloromethane (chloroform),35.4002,MDH Sub-Chronic,20.0
+105,09-26-JI-5,Trichloromethane (chloroform),45.0083,MDH Chronic,20.0
+106,09-26-JI-5,Trichloromethane (chloroform),45.0083,MDH Sub-Chronic,20.0
+107,09-26-JI-6,Trichloromethane (chloroform),45.5372,MDH Chronic,20.0
+108,09-26-JI-6,Trichloromethane (chloroform),45.5372,MDH Sub-Chronic,20.0
+109,9-26-JES-1,Trichloromethane (chloroform),38.3394,MDH Chronic,20.0
+110,9-26-JES-1,Trichloromethane (chloroform),38.3394,MDH Sub-Chronic,20.0
+111,09-26-KDP-2,Trichloromethane (chloroform),62.9747,MDH Chronic,20.0
+112,09-26-KDP-2,Trichloromethane (chloroform),62.9747,MDH Sub-Chronic,20.0
+113,09-27-KDP-3,Trichloromethane (chloroform),29.3274,MDH Chronic,20.0
+114,09-27-KDP-3,Trichloromethane (chloroform),29.3274,MDH Sub-Chronic,20.0
+115,09-27-KDP-6,Trichloromethane (chloroform),45.3442,MDH Chronic,20.0
+116,09-27-KDP-6,Trichloromethane (chloroform),45.3442,MDH Sub-Chronic,20.0
+117,09-27-KDP-8,Trichloromethane (chloroform),29.6341,MDH Chronic,20.0
+118,09-27-KDP-8,Trichloromethane (chloroform),29.6341,MDH Sub-Chronic,20.0
+119,09-27-KDP-7,Trichloromethane (chloroform),31.4044,MDH Chronic,20.0
+120,09-27-KDP-7,Trichloromethane (chloroform),31.4044,MDH Sub-Chronic,20.0
+121,09-27-KDP-9,Trichloromethane (chloroform),45.357,MDH Chronic,20.0
+122,09-27-KDP-9,Trichloromethane (chloroform),45.357,MDH Sub-Chronic,20.0
+123,09-27-KDP-10,Trichloromethane (chloroform),29.75,MDH Chronic,20.0
+124,09-27-KDP-10,Trichloromethane (chloroform),29.75,MDH Sub-Chronic,20.0
+125,10-02-23-JI-01,Trichloromethane (chloroform),29.9544,MDH Chronic,20.0
+126,10-02-23-JI-01,Trichloromethane (chloroform),29.9544,MDH Sub-Chronic,20.0
+127,10-02-23-JI-02,Trichloromethane (chloroform),31.8031,MDH Chronic,20.0
+128,10-02-23-JI-02,Trichloromethane (chloroform),31.8031,MDH Sub-Chronic,20.0
+129,10-02-23-JI-03,Trichloromethane (chloroform),34.1916,MDH Chronic,20.0
+130,10-02-23-JI-03,Trichloromethane (chloroform),34.1916,MDH Sub-Chronic,20.0
+131,10-02-KDP-1,Trichloromethane (chloroform),41.194,MDH Chronic,20.0
+132,10-02-KDP-1,Trichloromethane (chloroform),41.194,MDH Sub-Chronic,20.0
+133,10-02- KDP-4,Trichloromethane (chloroform),43.5208,MDH Chronic,20.0
+134,10-02- KDP-4,Trichloromethane (chloroform),43.5208,MDH Sub-Chronic,20.0
+135,10-02-KDP-6,Trichloromethane (chloroform),33.4206,MDH Chronic,20.0
+136,10-02-KDP-6,Trichloromethane (chloroform),33.4206,MDH Sub-Chronic,20.0
+137,10-2-KDP-8,Trichloromethane (chloroform),36.9577,MDH Chronic,20.0
+138,10-2-KDP-8,Trichloromethane (chloroform),36.9577,MDH Sub-Chronic,20.0
+139,10-02-KDP-9,Trichloromethane (chloroform),46.8263,MDH Chronic,20.0
+140,10-02-KDP-9,Trichloromethane (chloroform),46.8263,MDH Sub-Chronic,20.0
+141,10-02-KDP-10,Trichloromethane (chloroform),44.6607,MDH Chronic,20.0
+142,10-02-KDP-10,Trichloromethane (chloroform),44.6607,MDH Sub-Chronic,20.0
+143,10-03-23-JI-01,Trichloromethane (chloroform),46.1346,MDH Chronic,20.0
+144,10-03-23-JI-01,Trichloromethane (chloroform),46.1346,MDH Sub-Chronic,20.0
+145,10-03-23-JI-02,Trichloromethane (chloroform),51.2503,MDH Chronic,20.0
+146,10-03-23-JI-02,Trichloromethane (chloroform),51.2503,MDH Sub-Chronic,20.0
+147,10-03-23-JI-03,Trichloromethane (chloroform),42.0963,MDH Chronic,20.0
+148,10-03-23-JI-03,Trichloromethane (chloroform),42.0963,MDH Sub-Chronic,20.0
+149,10-03-23-JI-04,Trichloromethane (chloroform),45.144,MDH Chronic,20.0
+150,10-03-23-JI-04,Trichloromethane (chloroform),45.144,MDH Sub-Chronic,20.0
+151,10-03-23-Jl-05,Trichloromethane (chloroform),47.3547,MDH Chronic,20.0
+152,10-03-23-Jl-05,Trichloromethane (chloroform),47.3547,MDH Sub-Chronic,20.0
+153,10-03-JES-5,Trichloromethane (chloroform),20.9921,MDH Chronic,20.0
+154,10-03-JES-5,Trichloromethane (chloroform),20.9921,MDH Sub-Chronic,20.0
+155,10-03-JES-16,Trichloromethane (chloroform),40.3645,MDH Chronic,20.0
+156,10-03-JES-16,Trichloromethane (chloroform),40.3645,MDH Sub-Chronic,20.0
+157,10-04-JES-19,Trichloromethane (chloroform),47.1421,MDH Chronic,20.0
+158,10-04-JES-19,Trichloromethane (chloroform),47.1421,MDH Sub-Chronic,20.0
+159,10-04-JES-21,Trichloromethane (chloroform),44.9127,MDH Chronic,20.0
+160,10-04-JES-21,Trichloromethane (chloroform),44.9127,MDH Sub-Chronic,20.0
+161,10-04-KDP-1,Trichloromethane (chloroform),33.6554,MDH Chronic,20.0
+162,10-04-KDP-1,Trichloromethane (chloroform),33.6554,MDH Sub-Chronic,20.0
+163,10-04-KDP-3,Trichloromethane (chloroform),32.8338,MDH Chronic,20.0
+164,10-04-KDP-3,Trichloromethane (chloroform),32.8338,MDH Sub-Chronic,20.0
+165,10-04-KDP-4,Trichloromethane (chloroform),45.6448,MDH Chronic,20.0
+166,10-04-KDP-4,Trichloromethane (chloroform),45.6448,MDH Sub-Chronic,20.0
+167,10-04-KDP-5,Trichloromethane (chloroform),47.0004,MDH Chronic,20.0
+168,10-04-KDP-5,Trichloromethane (chloroform),47.0004,MDH Sub-Chronic,20.0
+169,10-04-KDP-7,Trichloromethane (chloroform),38.0363,MDH Chronic,20.0
+170,10-04-KDP-7,Trichloromethane (chloroform),38.0363,MDH Sub-Chronic,20.0
+171,10-9-23-JI-02,Trichloromethane (chloroform),40.0372,MDH Chronic,20.0
+172,10-9-23-JI-02,Trichloromethane (chloroform),40.0372,MDH Sub-Chronic,20.0
+173,10-9-23-JI-03,Trichloromethane (chloroform),40.1379,MDH Chronic,20.0
+174,10-9-23-JI-03,Trichloromethane (chloroform),40.1379,MDH Sub-Chronic,20.0
+175,10-9-23-JI-04,Trichloromethane (chloroform),43.2032,MDH Chronic,20.0
+176,10-9-23-JI-04,Trichloromethane (chloroform),43.2032,MDH Sub-Chronic,20.0
+177,10-3-23-JI-05,Trichloromethane (chloroform),37.951,MDH Chronic,20.0
+178,10-3-23-JI-05,Trichloromethane (chloroform),37.951,MDH Sub-Chronic,20.0
+179,10-10-23-JI-01,Trichloromethane (chloroform),42.5147,MDH Chronic,20.0
+180,10-10-23-JI-01,Trichloromethane (chloroform),42.5147,MDH Sub-Chronic,20.0
+181,10-10-23-JI-02,Trichloromethane (chloroform),62.9478,MDH Chronic,20.0
+182,10-10-23-JI-02,Trichloromethane (chloroform),62.9478,MDH Sub-Chronic,20.0
+183,10-10-23-JI-03,Trichloromethane (chloroform),50.2325,MDH Chronic,20.0
+184,10-10-23-JI-03,Trichloromethane (chloroform),50.2325,MDH Sub-Chronic,20.0
+185,10-10-23-JI-04,Trichloromethane (chloroform),39.1619,MDH Chronic,20.0
+186,10-10-23-JI-04,Trichloromethane (chloroform),39.1619,MDH Sub-Chronic,20.0
+187,10-10-23-JI-05,Trichloromethane (chloroform),34.177,MDH Chronic,20.0
+188,10-10-23-JI-05,Trichloromethane (chloroform),34.177,MDH Sub-Chronic,20.0
+189,10-12-23-JI-01,Trichloromethane (chloroform),32.1047,MDH Chronic,20.0
+190,10-12-23-JI-01,Trichloromethane (chloroform),32.1047,MDH Sub-Chronic,20.0
+191,10-12-23-JI-02,Trichloromethane (chloroform),31.3511,MDH Chronic,20.0
+192,10-12-23-JI-02,Trichloromethane (chloroform),31.3511,MDH Sub-Chronic,20.0
+193,10-12-23-JI-03,Trichloromethane (chloroform),29.0068,MDH Chronic,20.0
+194,10-12-23-JI-03,Trichloromethane (chloroform),29.0068,MDH Sub-Chronic,20.0
+195,10-12-23-JI-04,Trichloromethane (chloroform),31.2316,MDH Chronic,20.0
+196,10-12-23-JI-04,Trichloromethane (chloroform),31.2316,MDH Sub-Chronic,20.0
+197,10-13-23-JI-01,Trichloromethane (chloroform),32.2953,MDH Chronic,20.0
+198,10-13-23-JI-01,Trichloromethane (chloroform),32.2953,MDH Sub-Chronic,20.0
+199,10-13-23-JI-02,Trichloromethane (chloroform),33.9222,MDH Chronic,20.0
+200,10-13-23-JI-02,Trichloromethane (chloroform),33.9222,MDH Sub-Chronic,20.0
+201,10-17-KDP-1,Trichloromethane (chloroform),51.3046,MDH Chronic,20.0
+202,10-17-KDP-1,Trichloromethane (chloroform),51.3046,MDH Sub-Chronic,20.0
+203,10-17-JES-01,Trichloromethane (chloroform),29.7458,MDH Chronic,20.0
+204,10-17-JES-01,Trichloromethane (chloroform),29.7458,MDH Sub-Chronic,20.0
+205,10-17-JES-03,Trichloromethane (chloroform),46.1866,MDH Chronic,20.0
+206,10-17-JES-03,Trichloromethane (chloroform),46.1866,MDH Sub-Chronic,20.0
+207,10-17-JES-04,Trichloromethane (chloroform),32.5913,MDH Chronic,20.0
+208,10-17-JES-04,Trichloromethane (chloroform),32.5913,MDH Sub-Chronic,20.0
+209,10-18-23-JI-01,Trichloromethane (chloroform),25.0274,MDH Chronic,20.0
+210,10-18-23-JI-01,Trichloromethane (chloroform),25.0274,MDH Sub-Chronic,20.0
+211,10-18-KDP-2,Trichloromethane (chloroform),82.1658,MDH Chronic,20.0
+212,10-18-KDP-2,Trichloromethane (chloroform),82.1658,MDH Sub-Chronic,20.0
+213,10-18-KDP-2,Trichloromethane (chloroform),82.1658,EPA MCLG,70.0
+214,10-18-KDP-4,Trichloromethane (chloroform),58.3138,MDH Chronic,20.0
+215,10-18-KDP-4,Trichloromethane (chloroform),58.3138,MDH Sub-Chronic,20.0
+216,10-18-KDP-5,Trichloromethane (chloroform),21.1937,MDH Chronic,20.0
+217,10-18-KDP-5,Trichloromethane (chloroform),21.1937,MDH Sub-Chronic,20.0
+218,10-18-KDP-6,Trichloromethane (chloroform),39.8413,MDH Chronic,20.0
+219,10-18-KDP-6,Trichloromethane (chloroform),39.8413,MDH Sub-Chronic,20.0
+220,10-18-KDP-7,Trichloromethane (chloroform),36.9361,MDH Chronic,20.0
+221,10-18-KDP-7,Trichloromethane (chloroform),36.9361,MDH Sub-Chronic,20.0
+222,10-20-23-JI-01,Trichloromethane (chloroform),21.0881,MDH Chronic,20.0
+223,10-20-23-JI-01,Trichloromethane (chloroform),21.0881,MDH Sub-Chronic,20.0
+224,10-21-23-JI-01,Trichloromethane (chloroform),21.1567,MDH Chronic,20.0
+225,10-21-23-JI-01,Trichloromethane (chloroform),21.1567,MDH Sub-Chronic,20.0
+226,11-6-KDP-9,Trichloromethane (chloroform),22.0372,MDH Chronic,20.0
+227,11-6-KDP-9,Trichloromethane (chloroform),22.0372,MDH Sub-Chronic,20.0
+228,11-18-23-JI-07,Trichloromethane (chloroform),43.1212,MDH Chronic,20.0
+229,11-18-23-JI-07,Trichloromethane (chloroform),43.1212,MDH Sub-Chronic,20.0
+230,12-4-KDP-1,Trichloromethane (chloroform),31.0698,MDH Chronic,20.0
+231,12-4-KDP-1,Trichloromethane (chloroform),31.0698,MDH Sub-Chronic,20.0
+232,12-28-23-JI-02,Trichloromethane (chloroform),46.6734,MDH Chronic,20.0
+233,12-28-23-JI-02,Trichloromethane (chloroform),46.6734,MDH Sub-Chronic,20.0
+234,12-28-23-JI-07,Trichloromethane (chloroform),31.4676,MDH Chronic,20.0
+235,12-28-23-JI-07,Trichloromethane (chloroform),31.4676,MDH Sub-Chronic,20.0
+236,01-03-KDP-2,Trichloromethane (chloroform),33.3143,MDH Chronic,20.0
+237,01-03-KDP-2,Trichloromethane (chloroform),33.3143,MDH Sub-Chronic,20.0
+238,01-04-KDP-1,Trichloromethane (chloroform),53.5779,MDH Chronic,20.0
+239,01-04-KDP-1,Trichloromethane (chloroform),53.5779,MDH Sub-Chronic,20.0
+240,01-19-KDP-03,Trichloromethane (chloroform),26.3917,MDH Chronic,20.0
+241,01-19-KDP-03,Trichloromethane (chloroform),26.3917,MDH Sub-Chronic,20.0
+242,01-19-KDP-05,Trichloromethane (chloroform),72.2637,MDH Chronic,20.0
+243,01-19-KDP-05,Trichloromethane (chloroform),72.2637,MDH Sub-Chronic,20.0
+244,01-19-KDP-05,Trichloromethane (chloroform),72.2637,EPA MCLG,70.0
+245,01-19-KDP-07,Trichloromethane (chloroform),42.3325,MDH Chronic,20.0
+246,01-19-KDP-07,Trichloromethane (chloroform),42.3325,MDH Sub-Chronic,20.0
+247,01.26.KDP.03,Trichloromethane (chloroform),32.0745,MDH Chronic,20.0
+248,01.26.KDP.03,Trichloromethane (chloroform),32.0745,MDH Sub-Chronic,20.0
+249,02-02-KDP-03,Trichloromethane (chloroform),65.6697,MDH Chronic,20.0
+250,02-02-KDP-03,Trichloromethane (chloroform),65.6697,MDH Sub-Chronic,20.0
+251,03-09-KDP-01,Trichloromethane (chloroform),42.8943,MDH Chronic,20.0
+252,03-09-KDP-01,Trichloromethane (chloroform),42.8943,MDH Sub-Chronic,20.0
+253,03-11-KDP-04,Trichloromethane (chloroform),55.4868,MDH Chronic,20.0
+254,03-11-KDP-04,Trichloromethane (chloroform),55.4868,MDH Sub-Chronic,20.0
+255,03-20-CDS-03,Trichloromethane (chloroform),27.5275,MDH Chronic,20.0
+256,03-20-CDS-03,Trichloromethane (chloroform),27.5275,MDH Sub-Chronic,20.0
+257,03-05-KDP-03,Trichloromethane (chloroform),60.4599,MDH Chronic,20.0
+258,03-05-KDP-03,Trichloromethane (chloroform),60.4599,MDH Sub-Chronic,20.0
+259,4-12-KDP-05,Trichloromethane (chloroform),25.2949,MDH Chronic,20.0
+260,4-12-KDP-05,Trichloromethane (chloroform),25.2949,MDH Sub-Chronic,20.0
+261,04.26.KDP.01,Trichloromethane (chloroform),25.544,MDH Chronic,20.0
+262,04.26.KDP.01,Trichloromethane (chloroform),25.544,MDH Sub-Chronic,20.0
+263,04.26.KDP.03,Trichloromethane (chloroform),22.0298,MDH Chronic,20.0
+264,04.26.KDP.03,Trichloromethane (chloroform),22.0298,MDH Sub-Chronic,20.0
+265,05-04-KDP-02,Trichloromethane (chloroform),34.1361,MDH Chronic,20.0
+266,05-04-KDP-02,Trichloromethane (chloroform),34.1361,MDH Sub-Chronic,20.0
+267,05-04-KDP-03,Trichloromethane (chloroform),35.0563,MDH Chronic,20.0
+268,05-04-KDP-03,Trichloromethane (chloroform),35.0563,MDH Sub-Chronic,20.0
+269,05-04-KDP-05,Trichloromethane (chloroform),52.3095,MDH Chronic,20.0
+270,05-04-KDP-05,Trichloromethane (chloroform),52.3095,MDH Sub-Chronic,20.0
+271,06-07-KDP-01,Trichloromethane (chloroform),48.7448,MDH Chronic,20.0
+272,06-07-KDP-01,Trichloromethane (chloroform),48.7448,MDH Sub-Chronic,20.0
+273,06-14-KDP-03,Trichloromethane (chloroform),48.3396,MDH Chronic,20.0
+274,06-14-KDP-03,Trichloromethane (chloroform),48.3396,MDH Sub-Chronic,20.0
+275,06-14-KDP-19,Trichloromethane (chloroform),49.4922,MDH Chronic,20.0
+276,06-14-KDP-19,Trichloromethane (chloroform),49.4922,MDH Sub-Chronic,20.0
+277,07-19-KDP-01,Trichloromethane (chloroform),20.2476,MDH Chronic,20.0
+278,07-19-KDP-01,Trichloromethane (chloroform),20.2476,MDH Sub-Chronic,20.0
+279,07-19-KDP-05,Trichloromethane (chloroform),40.5608,MDH Chronic,20.0
+280,07-19-KDP-05,Trichloromethane (chloroform),40.5608,MDH Sub-Chronic,20.0
+281,08-02-KDP-05,Trichloromethane (chloroform),53.4454,MDH Chronic,20.0
+282,08-02-KDP-05,Trichloromethane (chloroform),53.4454,MDH Sub-Chronic,20.0
+283,8-29-24-Cks-5,Trichloromethane (chloroform),53.6177,MDH Chronic,20.0
+284,8-29-24-Cks-5,Trichloromethane (chloroform),53.6177,MDH Sub-Chronic,20.0
+285,8-29-24-Cks-6,Trichloromethane (chloroform),41.6135,MDH Chronic,20.0
+286,8-29-24-Cks-6,Trichloromethane (chloroform),41.6135,MDH Sub-Chronic,20.0
+287,8-29-24-CKS-7,Trichloromethane (chloroform),40.6194,MDH Chronic,20.0
+288,8-29-24-CKS-7,Trichloromethane (chloroform),40.6194,MDH Sub-Chronic,20.0
+289,08-30-24-KDP-01,Trichloromethane (chloroform),32.3938,MDH Chronic,20.0
+290,08-30-24-KDP-01,Trichloromethane (chloroform),32.3938,MDH Sub-Chronic,20.0
+291,08-30-24-KDP-04,Trichloromethane (chloroform),37.7463,MDH Chronic,20.0
+292,08-30-24-KDP-04,Trichloromethane (chloroform),37.7463,MDH Sub-Chronic,20.0
+293,08-30-24-KDP-05,Trichloromethane (chloroform),28.6105,MDH Chronic,20.0
+294,08-30-24-KDP-05,Trichloromethane (chloroform),28.6105,MDH Sub-Chronic,20.0
+295,08-30-24-KDP-06,Trichloromethane (chloroform),31.6149,MDH Chronic,20.0
+296,08-30-24-KDP-06,Trichloromethane (chloroform),31.6149,MDH Sub-Chronic,20.0
+297,08-30-24-KDP-07,Trichloromethane (chloroform),46.783,MDH Chronic,20.0
+298,08-30-24-KDP-07,Trichloromethane (chloroform),46.783,MDH Sub-Chronic,20.0
+299,08-30-24-KDP-13,Trichloromethane (chloroform),20.0078,MDH Chronic,20.0
+300,08-30-24-KDP-13,Trichloromethane (chloroform),20.0078,MDH Sub-Chronic,20.0
+301,10-18-24-KDP-01,Trichloromethane (chloroform),67.5927,MDH Chronic,20.0
+302,10-18-24-KDP-01,Trichloromethane (chloroform),67.5927,MDH Sub-Chronic,20.0
+303,08-16-CKS-2,Bromodichloromethane,5.961,EPA MCLG,0.0
+304,08-16-CKS-3,Bromodichloromethane,6.285,EPA MCLG,0.0
+305,08-16-CKS-4,Bromodichloromethane,6.171,EPA MCLG,0.0
+306,08-16-CKS-6,Bromodichloromethane,6.923,EPA MCLG,0.0
+307,08-16-CKS-8,Bromodichloromethane,7.944,EPA MCLG,0.0
+308,08-16-CKS-10,Bromodichloromethane,8.54,EPA MCLG,0.0
+309,08-16-CKS-11,Bromodichloromethane,7.962,EPA MCLG,0.0
+310,08-23-CKS-22,Bromodichloromethane,6.2686,EPA MCLG,0.0
+311,08-23-CKS-23,Bromodichloromethane,7.1684,EPA MCLG,0.0
+312,08-25-CKS-32,Bromodichloromethane,4.624,EPA MCLG,0.0
+313,08-25-CKS-33,Bromodichloromethane,5.8192,EPA MCLG,0.0
+314,08-25-CKS-35,Bromodichloromethane,4.6644,EPA MCLG,0.0
+315,08-29-CKS-41,Bromodichloromethane,7.7174,EPA MCLG,0.0
+316,08-29-CKS-42,Bromodichloromethane,7.8614,EPA MCLG,0.0
+317,08-29-CKS-43,Bromodichloromethane,8.6972,EPA MCLG,0.0
+318,08-29-CKS-51,Bromodichloromethane,6.8627,EPA MCLG,0.0
+319,08-29-CKS-52,Bromodichloromethane,6.6847,EPA MCLG,0.0
+320,08-29-CKS-53,Bromodichloromethane,4.4572,EPA MCLG,0.0
+321,08-29-CKS-54,Bromodichloromethane,6.84,EPA MCLG,0.0
+322,08-29-CKS-55,Bromodichloromethane,7.3367,EPA MCLG,0.0
+323,8-30-23-kellie-1,Bromodichloromethane,4.1027,EPA MCLG,0.0
+324,8-30-23-kellie-2,Bromodichloromethane,3.7561,EPA MCLG,0.0
+325,8-30-23-kellie-3,Bromodichloromethane,6.8312,EPA MCLG,0.0
+326,8-30-23-kellie-4,Bromodichloromethane,8.0327,EPA MCLG,0.0
+327,8-30-23-kellie-6,Bromodichloromethane,5.3901,EPA MCLG,0.0
+328,09-01-CKS-61,Bromodichloromethane,2.4732,EPA MCLG,0.0
+329,09-01-CKS-62,Bromodichloromethane,7.7422,EPA MCLG,0.0
+330,9-1-23-Kellie-1,Bromodichloromethane,8.6495,EPA MCLG,0.0
+331,9-1-23-Kellie-2,Bromodichloromethane,4.981,EPA MCLG,0.0
+332,9-1-23-Kellie-3,Bromodichloromethane,8.7142,EPA MCLG,0.0
+333,9-8-KDP-1,Bromodichloromethane,8.4607,EPA MCLG,0.0
+334,9-8-KDP-2,Bromodichloromethane,4.4183,EPA MCLG,0.0
+335,9-8-KDP-3,Bromodichloromethane,7.4795,EPA MCLG,0.0
+336,9-8-KDP-4,Bromodichloromethane,7.7328,EPA MCLG,0.0
+337,09-11-KDP-1,Bromodichloromethane,3.6099,EPA MCLG,0.0
+338,09-11-KDP-2,Bromodichloromethane,7.1232,EPA MCLG,0.0
+339,09-11-KDP-3,Bromodichloromethane,6.7336,EPA MCLG,0.0
+340,9-12-CKS-1,Bromodichloromethane,16.8789,EPA MCLG,0.0
+341,9-12-CKS-2,Bromodichloromethane,14.7643,EPA MCLG,0.0
+342,9-12-CKS-3,Bromodichloromethane,13.5636,EPA MCLG,0.0
+343,9-12-CKS-4,Bromodichloromethane,12.0447,EPA MCLG,0.0
+344,09-12-KDP-1,Bromodichloromethane,5.6799,EPA MCLG,0.0
+345,09-12-KDP-2,Bromodichloromethane,5.9102,EPA MCLG,0.0
+346,09-12-KDP-3,Bromodichloromethane,6.7532,EPA MCLG,0.0
+347,9-14-Cks-1,Bromodichloromethane,12.8865,EPA MCLG,0.0
+348,9-14-CKS-2,Bromodichloromethane,6.0837,EPA MCLG,0.0
+349,9-14-Cks-3,Bromodichloromethane,12.128,EPA MCLG,0.0
+350,9-14-CKS-4,Bromodichloromethane,19.3194,EPA MCLG,0.0
+351,9-14-Cks-5,Bromodichloromethane,13.8276,EPA MCLG,0.0
+352,09-14-Cks-6,Bromodichloromethane,16.2542,EPA MCLG,0.0
+353,09-14-JJ-2,Bromodichloromethane,4.5294,EPA MCLG,0.0
+354,9-14-CKS-8,Bromodichloromethane,15.8895,EPA MCLG,0.0
+355,09-14-JJ-3,Bromodichloromethane,3.2612,EPA MCLG,0.0
+356,09-14-KDP-1,Bromodichloromethane,5.5203,EPA MCLG,0.0
+357,09-14-KDP-2,Bromodichloromethane,4.2163,EPA MCLG,0.0
+358,09-14-KDP-3,Bromodichloromethane,2.1452,EPA MCLG,0.0
+359,09-14-KDP-5,Bromodichloromethane,9.7821,EPA MCLG,0.0
+360,09-18-KDP-1,Bromodichloromethane,7.4033,EPA MCLG,0.0
+361,09-19-KDP-1,Bromodichloromethane,6.9835,EPA MCLG,0.0
+362,09-22-KDP-5,Bromodichloromethane,2.0653,EPA MCLG,0.0
+363,09-22-KDP-7,Bromodichloromethane,6.9603,EPA MCLG,0.0
+364,09-25-KDP-3,Bromodichloromethane,8.0684,EPA MCLG,0.0
+365,09-26-JI-1,Bromodichloromethane,16.2939,EPA MCLG,0.0
+366,09-26-JI-3,Bromodichloromethane,14.8348,EPA MCLG,0.0
+367,09-26-JI-4,Bromodichloromethane,15.3078,EPA MCLG,0.0
+368,09-26-JI-5,Bromodichloromethane,17.1247,EPA MCLG,0.0
+369,09-26-JI-6,Bromodichloromethane,3.054,EPA MCLG,0.0
+370,9-26-JES-1,Bromodichloromethane,11.283,EPA MCLG,0.0
+371,09-26-KDP-2,Bromodichloromethane,7.728,EPA MCLG,0.0
+372,09-27-KDP-3,Bromodichloromethane,6.3591,EPA MCLG,0.0
+373,09-27-KDP-6,Bromodichloromethane,4.2346,EPA MCLG,0.0
+374,09-27-KDP-8,Bromodichloromethane,4.8554,EPA MCLG,0.0
+375,09-27-KDP-7,Bromodichloromethane,5.5091,EPA MCLG,0.0
+376,09-27-KDP-9,Bromodichloromethane,5.2886,EPA MCLG,0.0
+377,09-27-KDP-10,Bromodichloromethane,6.1143,EPA MCLG,0.0
+378,10-02-23-JI-01,Bromodichloromethane,14.2141,EPA MCLG,0.0
+379,10-02-23-JI-02,Bromodichloromethane,14.7462,EPA MCLG,0.0
+380,10-02-23-JI-03,Bromodichloromethane,15.3867,EPA MCLG,0.0
+381,10-02-KDP-1,Bromodichloromethane,4.8756,EPA MCLG,0.0
+382,10-02- KDP-4,Bromodichloromethane,5.8847,EPA MCLG,0.0
+383,10-02-KDP-6,Bromodichloromethane,5.3209,EPA MCLG,0.0
+384,10-2-KDP-8,Bromodichloromethane,3.4838,EPA MCLG,0.0
+385,10-02-KDP-9,Bromodichloromethane,4.946,EPA MCLG,0.0
+386,10-02-KDP-10,Bromodichloromethane,5.2377,EPA MCLG,0.0
+387,10-03-23-JI-01,Bromodichloromethane,14.9655,EPA MCLG,0.0
+388,10-03-23-JI-02,Bromodichloromethane,7.3984,EPA MCLG,0.0
+389,10-03-23-JI-03,Bromodichloromethane,14.5841,EPA MCLG,0.0
+390,10-03-23-JI-04,Bromodichloromethane,16.6517,EPA MCLG,0.0
+391,10-03-23-Jl-05,Bromodichloromethane,16.1942,EPA MCLG,0.0
+392,10-03-JES-5,Bromodichloromethane,7.0426,EPA MCLG,0.0
+393,10-03-JES-16,Bromodichloromethane,11.5777,EPA MCLG,0.0
+394,10-04-JES-19,Bromodichloromethane,12.2144,EPA MCLG,0.0
+395,10-04-JES-21,Bromodichloromethane,14.8015,EPA MCLG,0.0
+396,10-04-JES-22,Bromodichloromethane,7.5303,EPA MCLG,0.0
+397,10-04-KDP-1,Bromodichloromethane,4.4758,EPA MCLG,0.0
+398,10-04-KDP-3,Bromodichloromethane,4.2682,EPA MCLG,0.0
+399,10-04-KDP-4,Bromodichloromethane,2.8623,EPA MCLG,0.0
+400,10-04-JES-26,Bromodichloromethane,7.7653,EPA MCLG,0.0
+401,10-04-KDP-5,Bromodichloromethane,4.2557,EPA MCLG,0.0
+402,10-04-KDP-7,Bromodichloromethane,5.0456,EPA MCLG,0.0
+403,10-9-23-JI-01,Bromodichloromethane,5.8607,EPA MCLG,0.0
+404,10-9-23-JI-02,Bromodichloromethane,15.3096,EPA MCLG,0.0
+405,10-9-23-JI-03,Bromodichloromethane,14.3678,EPA MCLG,0.0
+406,10-9-23-JI-04,Bromodichloromethane,16.6781,EPA MCLG,0.0
+407,10-3-23-JI-05,Bromodichloromethane,14.5524,EPA MCLG,0.0
+408,10-10-23-JI-01,Bromodichloromethane,15.5209,EPA MCLG,0.0
+409,10-10-23-JI-02,Bromodichloromethane,18.78,EPA MCLG,0.0
+410,10-10-23-JI-03,Bromodichloromethane,18.2568,EPA MCLG,0.0
+411,10-10-23-JI-04,Bromodichloromethane,14.5607,EPA MCLG,0.0
+412,10-10-23-JI-05,Bromodichloromethane,12.5401,EPA MCLG,0.0
+413,10-12-23-JI-01,Bromodichloromethane,13.0497,EPA MCLG,0.0
+414,10-12-23-JI-02,Bromodichloromethane,13.0393,EPA MCLG,0.0
+415,10-12-23-JI-03,Bromodichloromethane,11.6895,EPA MCLG,0.0
+416,10-12-23-JI-04,Bromodichloromethane,12.1207,EPA MCLG,0.0
+417,10-13-23-JI-01,Bromodichloromethane,13.6753,EPA MCLG,0.0
+418,10-13-23-JI-02,Bromodichloromethane,14.0872,EPA MCLG,0.0
+419,10-13-23-JI-03,Bromodichloromethane,9.1606,EPA MCLG,0.0
+420,10-13-23-JI-04,Bromodichloromethane,5.0128,EPA MCLG,0.0
+421,10-13-23-JI-05,Bromodichloromethane,4.3663,EPA MCLG,0.0
+422,10-17-KDP-1,Bromodichloromethane,3.4492,EPA MCLG,0.0
+423,10-17-JES-01,Bromodichloromethane,9.7713,EPA MCLG,0.0
+424,10-17-JES-03,Bromodichloromethane,15.5686,EPA MCLG,0.0
+425,10-17-JES-04,Bromodichloromethane,11.7224,EPA MCLG,0.0
+426,10-17-JES-06,Bromodichloromethane,8.87,EPA MCLG,0.0
+427,10-17-JES-07,Bromodichloromethane,9.3845,EPA MCLG,0.0
+428,10-18-23-JI-01,Bromodichloromethane,12.1207,EPA MCLG,0.0
+429,10-18-KDP-2,Bromodichloromethane,7.7355,EPA MCLG,0.0
+430,10-18-KDP-4,Bromodichloromethane,7.1575,EPA MCLG,0.0
+431,10-18-KDP-5,Bromodichloromethane,5.5145,EPA MCLG,0.0
+432,10-18-KDP-6,Bromodichloromethane,9.3021,EPA MCLG,0.0
+433,10-18-KDP-7,Bromodichloromethane,7.8382,EPA MCLG,0.0
+434,10-20-23-JI-01,Bromodichloromethane,15.4994,EPA MCLG,0.0
+435,10-20-23-JI-02,Bromodichloromethane,8.8094,EPA MCLG,0.0
+436,10-20-23-JI-05,Bromodichloromethane,11.7328,EPA MCLG,0.0
+437,10-21-23-JI-01,Bromodichloromethane,15.83,EPA MCLG,0.0
+438,10-25-KDP-4,Bromodichloromethane,3.2668,EPA MCLG,0.0
+439,10-27-23-JI-01,Bromodichloromethane,8.7178,EPA MCLG,0.0
+440,10-27-23-JI-02,Bromodichloromethane,7.8563,EPA MCLG,0.0
+441,10-27-23-JI-03,Bromodichloromethane,9.1404,EPA MCLG,0.0
+442,10-28-JES-02,Bromodichloromethane,10.4465,EPA MCLG,0.0
+443,10-28-JES-03,Bromodichloromethane,4.3906,EPA MCLG,0.0
+444,10-28-JES-04,Bromodichloromethane,4.9493,EPA MCLG,0.0
+445,10-28-JES-05,Bromodichloromethane,5.7559,EPA MCLG,0.0
+446,10-28-JES-06,Bromodichloromethane,4.9328,EPA MCLG,0.0
+447,10-28-JES-07,Bromodichloromethane,11.5968,EPA MCLG,0.0
+448,10-28-JES-08,Bromodichloromethane,9.4369,EPA MCLG,0.0
+449,11-07-CKS-7,Bromodichloromethane,1.5234,EPA MCLG,0.0
+450,11-6-KDP-9,Bromodichloromethane,2.8704,EPA MCLG,0.0
+451,11-8-KDP-1,Bromodichloromethane,3.4469,EPA MCLG,0.0
+452,11-9-23-JI-03,Bromodichloromethane,6.1661,EPA MCLG,0.0
+453,11-9-23-JI-02,Bromodichloromethane,8.7864,EPA MCLG,0.0
+454,11-9-KDP-4,Bromodichloromethane,4.6227,EPA MCLG,0.0
+455,11-13-23-JI-14,Bromodichloromethane,5.0057,EPA MCLG,0.0
+456,11-13-23-JI-13,Bromodichloromethane,5.0529,EPA MCLG,0.0
+457,11-13-23-JI-11,Bromodichloromethane,11.7395,EPA MCLG,0.0
+458,11-13-23-JI-10,Bromodichloromethane,8.3858,EPA MCLG,0.0
+459,11-13-23-JI-09,Bromodichloromethane,9.3445,EPA MCLG,0.0
+460,11-13-23-JI-08,Bromodichloromethane,7.9376,EPA MCLG,0.0
+461,11-13-23-JI-07,Bromodichloromethane,9.5965,EPA MCLG,0.0
+462,11-13-23-JI-06,Bromodichloromethane,8.9475,EPA MCLG,0.0
+463,11-13-23-JI-05,Bromodichloromethane,10.0366,EPA MCLG,0.0
+464,11-13-23-JI-04,Bromodichloromethane,8.8388,EPA MCLG,0.0
+465,11-13-23-JI-03,Bromodichloromethane,4.583,EPA MCLG,0.0
+466,11-13-23-JI-02,Bromodichloromethane,8.3176,EPA MCLG,0.0
+467,11-13-23-JI-01,Bromodichloromethane,8.3939,EPA MCLG,0.0
+468,11-17-23-JI-04,Bromodichloromethane,7.5778,EPA MCLG,0.0
+469,11-17-23-JI-03,Bromodichloromethane,10.1336,EPA MCLG,0.0
+470,11-17-23-JI-01,Bromodichloromethane,10.0021,EPA MCLG,0.0
+471,11-17-23-JI-06,Bromodichloromethane,10.5668,EPA MCLG,0.0
+472,11-17-23-JI-05,Bromodichloromethane,11.9012,EPA MCLG,0.0
+473,11-18-23-JI-08,Bromodichloromethane,4.4659,EPA MCLG,0.0
+474,11-18-23-JI-15,Bromodichloromethane,8.9628,EPA MCLG,0.0
+475,11-18-23-JI-12,Bromodichloromethane,9.1363,EPA MCLG,0.0
+476,11-18-23-JI-07,Bromodichloromethane,10.1152,EPA MCLG,0.0
+477,11-18-23-JI-03,Bromodichloromethane,8.7816,EPA MCLG,0.0
+478,12-4-KDP-1,Bromodichloromethane,5.1432,EPA MCLG,0.0
+479,12-6-KDP-1,Bromodichloromethane,2.663,EPA MCLG,0.0
+480,12-12-23-JI-02,Bromodichloromethane,5.2137,EPA MCLG,0.0
+481,12-13-23-JI-02,Bromodichloromethane,8.1751,EPA MCLG,0.0
+482,12-13-23-JI-03,Bromodichloromethane,4.6318,EPA MCLG,0.0
+483,12-14-23-JI-02,Bromodichloromethane,3.5263,EPA MCLG,0.0
+484,12-28-23-JI-02,Bromodichloromethane,14.2597,EPA MCLG,0.0
+485,12-28-23-JI-07,Bromodichloromethane,12.1955,EPA MCLG,0.0
+486,01-03-KDP-2,Bromodichloromethane,2.9064,EPA MCLG,0.0
+487,01-04-KDP-1,Bromodichloromethane,4.8475,EPA MCLG,0.0
+488,01-19-KDP-03,Bromodichloromethane,1.7121,EPA MCLG,0.0
+489,01-19-KDP-05,Bromodichloromethane,3.9523,EPA MCLG,0.0
+490,01-19-KDP-07,Bromodichloromethane,3.395,EPA MCLG,0.0
+491,01.26.KDP.03,Bromodichloromethane,2.1875,EPA MCLG,0.0
+492,02-02-KDP-01,Bromodichloromethane,2.1692,EPA MCLG,0.0
+493,02-02-KDP-03,Bromodichloromethane,7.2363,EPA MCLG,0.0
+494,02-02-KDP-04,Bromodichloromethane,6.368,EPA MCLG,0.0
+495,02-15-24-JI-04,Bromodichloromethane,6.3924,EPA MCLG,0.0
+496,02-15-24-JI-07,Bromodichloromethane,8.4324,EPA MCLG,0.0
+497,02-15-24-JI-08,Bromodichloromethane,9.8964,EPA MCLG,0.0
+498,02-15-24-JI-09,Bromodichloromethane,9.1268,EPA MCLG,0.0
+499,2-22-CKS-1,Bromodichloromethane,2.69,EPA MCLG,0.0
+500,03-09-KDP-01,Bromodichloromethane,4.3879,EPA MCLG,0.0
+501,03-11-KDP-04,Bromodichloromethane,5.1051,EPA MCLG,0.0
+502,03-11-24-JI-01,Bromodichloromethane,7.0802,EPA MCLG,0.0
+503,03-11-24-02-JI,Bromodichloromethane,7.6614,EPA MCLG,0.0
+504,03-20-CDS-01,Bromodichloromethane,4.3442,EPA MCLG,0.0
+505,03-20-CDS-03,Bromodichloromethane,14.2901,EPA MCLG,0.0
+506,03-20-CDS-05,Bromodichloromethane,6.0941,EPA MCLG,0.0
+507,03-20-CDS-06,Bromodichloromethane,3.8225,EPA MCLG,0.0
+508,03-20-CDS-08,Bromodichloromethane,5.978,EPA MCLG,0.0
+509,3-20-24-JI-01,Bromodichloromethane,6.4527,EPA MCLG,0.0
+510,3-20-24-JI-13,Bromodichloromethane,6.8752,EPA MCLG,0.0
+511,3-20-24-JI-15,Bromodichloromethane,9.174,EPA MCLG,0.0
+512,3-20-24-JI-17,Bromodichloromethane,6.3845,EPA MCLG,0.0
+513,03-05-KDP-03,Bromodichloromethane,7.0218,EPA MCLG,0.0
+514,4-11-24-JI-01,Bromodichloromethane,6.5972,EPA MCLG,0.0
+515,4-12-24-JI-01,Bromodichloromethane,4.4847,EPA MCLG,0.0
+516,4-12-24-JI-02,Bromodichloromethane,8.9773,EPA MCLG,0.0
+517,4-12-KDP-01,Bromodichloromethane,2.7958,EPA MCLG,0.0
+518,4-12-KDP-03,Bromodichloromethane,3.0213,EPA MCLG,0.0
+519,4-12-KDP-05,Bromodichloromethane,3.4727,EPA MCLG,0.0
+520,04.26.KDP.01,Bromodichloromethane,13.7079,EPA MCLG,0.0
+521,04.26.KDP.03,Bromodichloromethane,2.3773,EPA MCLG,0.0
+522,05-04-KDP-02,Bromodichloromethane,4.2459,EPA MCLG,0.0
+523,05-04-KDP-03,Bromodichloromethane,3.9487,EPA MCLG,0.0
+524,05-04-KDP-05,Bromodichloromethane,5.3247,EPA MCLG,0.0
+525,06-07-KDP-01,Bromodichloromethane,3.9582,EPA MCLG,0.0
+526,6-11-24-01-JI,Bromodichloromethane,6.4349,EPA MCLG,0.0
+527,06-14-KDP-03,Bromodichloromethane,2.4856,EPA MCLG,0.0
+528,06-14-KDP-19,Bromodichloromethane,4.763,EPA MCLG,0.0
+529,07-19-KDP-01,Bromodichloromethane,5.7233,EPA MCLG,0.0
+530,07-19-KDP-02,Bromodichloromethane,5.0157,EPA MCLG,0.0
+531,07-19-KDP-03,Bromodichloromethane,4.7918,EPA MCLG,0.0
+532,07-19-KDP-05,Bromodichloromethane,1.098,EPA MCLG,0.0
+533,7-25-24-JI-01,Bromodichloromethane,4.803,EPA MCLG,0.0
+534,7-25-24-JI-02,Bromodichloromethane,4.5787,EPA MCLG,0.0
+535,08-02-KDP-01,Bromodichloromethane,5.6507,EPA MCLG,0.0
+536,08-02-KDP-02,Bromodichloromethane,2.9499,EPA MCLG,0.0
+537,08-02-KDP-05,Bromodichloromethane,5.7459,EPA MCLG,0.0
+538,8-29-24-Cks-5,Bromodichloromethane,15.4048,EPA MCLG,0.0
+539,8-29-24-Cks-6,Bromodichloromethane,15.9946,EPA MCLG,0.0
+540,8-29-24-CKS-7,Bromodichloromethane,16.7038,EPA MCLG,0.0
+541,08-30-24-KDP-01,Bromodichloromethane,1.162,EPA MCLG,0.0
+542,08-30-24-KDP-04,Bromodichloromethane,4.7861,EPA MCLG,0.0
+543,08-30-24-KDP-05,Bromodichloromethane,3.3359,EPA MCLG,0.0
+544,08-30-24-KDP-06,Bromodichloromethane,10.2633,EPA MCLG,0.0
+545,08-30-24-KDP-07,Bromodichloromethane,10.8712,EPA MCLG,0.0
+546,08-30-24-KDP-13,Bromodichloromethane,8.3144,EPA MCLG,0.0
+547,10-04-24-KDP-01,Bromodichloromethane,6.9409,EPA MCLG,0.0
+548,10-04-24-KDP-02,Bromodichloromethane,12.4645,EPA MCLG,0.0
+549,10-18-24-CKS-7,Bromodichloromethane,1.8286,EPA MCLG,0.0
+550,10-18-24-KDP-01,Bromodichloromethane,8.5765,EPA MCLG,0.0
+551,10-25-24-KDP-05,Bromodichloromethane,6.4283,EPA MCLG,0.0
+552,9-14-Cks-3,Dibromochloromethane,14.7821,MDH Chronic,10.0
+553,9-14-CKS-4,Dibromochloromethane,10.595,MDH Chronic,10.0
+554,9-14-Cks-5,Dibromochloromethane,11.9015,MDH Chronic,10.0
+555,9-14-CKS-8,Dibromochloromethane,13.0527,MDH Chronic,10.0
+556,09-26-JI-1,Dibromochloromethane,12.0569,MDH Chronic,10.0
+557,09-26-JI-3,Dibromochloromethane,10.5622,MDH Chronic,10.0
+558,09-26-JI-4,Dibromochloromethane,11.2005,MDH Chronic,10.0
+559,09-26-JI-5,Dibromochloromethane,10.2074,MDH Chronic,10.0
+560,10-02-23-JI-01,Dibromochloromethane,12.6606,MDH Chronic,10.0
+561,10-02-23-JI-02,Dibromochloromethane,12.606,MDH Chronic,10.0
+562,10-02-23-JI-03,Dibromochloromethane,12.1093,MDH Chronic,10.0
+563,10-20-23-JI-01,Dibromochloromethane,17.7881,MDH Chronic,10.0
+564,10-20-23-JI-02,Dibromochloromethane,10.3383,MDH Chronic,10.0
+565,10-20-23-JI-05,Dibromochloromethane,10.8566,MDH Chronic,10.0
+566,10-21-23-JI-01,Dibromochloromethane,21.9922,MDH Chronic,10.0
+567,10-25-KDP-4,Dibromochloromethane,11.0656,MDH Chronic,10.0
+568,10-27-23-JI-01,Dibromochloromethane,10.7832,MDH Chronic,10.0
+569,10-27-23-JI-03,Dibromochloromethane,10.8157,MDH Chronic,10.0
+570,10-28-JES-07,Dibromochloromethane,16.122,MDH Chronic,10.0
+571,10-28-JES-08,Dibromochloromethane,12.721,MDH Chronic,10.0
+572,11-9-23-JI-02,Dibromochloromethane,12.2509,MDH Chronic,10.0
+573,11-9-KDP-4,Dibromochloromethane,10.1896,MDH Chronic,10.0
+574,11-13-23-JI-11,Dibromochloromethane,10.9405,MDH Chronic,10.0
+575,11-17-23-JI-01,Dibromochloromethane,11.8508,MDH Chronic,10.0
+576,11-17-23-JI-06,Dibromochloromethane,12.4982,MDH Chronic,10.0
+577,11-17-23-JI-05,Dibromochloromethane,17.344,MDH Chronic,10.0
+578,04.26.KDP.01,Dibromochloromethane,12.5186,MDH Chronic,10.0
+579,8-29-24-Cks-6,Dibromochloromethane,13.9427,MDH Chronic,10.0
+580,8-29-24-CKS-7,Dibromochloromethane,15.6523,MDH Chronic,10.0
+581,10-04-24-KDP-02,Dibromochloromethane,10.5811,MDH Chronic,10.0
+582,09-01-CKS-63,Bromoform,5.9081,EPA MCLG,0.0
+583,9-12-CKS-4,Bromoform,3.6203,EPA MCLG,0.0
+584,9-14-Cks-1,Bromoform,2.0104,EPA MCLG,0.0
+585,9-14-Cks-3,Bromoform,26.4982,EPA MCLG,0.0
+586,9-14-CKS-4,Bromoform,3.8466,EPA MCLG,0.0
+587,9-14-Cks-5,Bromoform,9.065,EPA MCLG,0.0
+588,09-14-Cks-6,Bromoform,3.7042,EPA MCLG,0.0
+589,9-14-CKS-8,Bromoform,9.4304,EPA MCLG,0.0
+590,09-22-KDP-5,Bromoform,7.3138,EPA MCLG,0.0
+591,09-26-JI-1,Bromoform,7.2331,EPA MCLG,0.0
+592,09-26-JI-3,Bromoform,6.6803,EPA MCLG,0.0
+593,09-26-JI-4,Bromoform,8.0116,EPA MCLG,0.0
+594,09-26-JI-5,Bromoform,4.4864,EPA MCLG,0.0
+595,09-26-JI-6,Bromoform,2.3477,EPA MCLG,0.0
+596,9-26-JES-1,Bromoform,2.1407,EPA MCLG,0.0
+597,9-26-JES-2,Bromoform,2.5339,EPA MCLG,0.0
+598,10-02-23-JI-01,Bromoform,11.0816,EPA MCLG,0.0
+599,10-02-23-JI-02,Bromoform,10.4679,EPA MCLG,0.0
+600,10-02-23-JI-03,Bromoform,8.0733,EPA MCLG,0.0
+601,10-03-23-JI-02,Bromoform,10.2007,EPA MCLG,0.0
+602,10-03-JES-5,Bromoform,6.7671,EPA MCLG,0.0
+603,10-03-JES-6,Bromoform,4.7371,EPA MCLG,0.0
+604,10-03-JES-9,Bromoform,33.9244,EPA MCLG,0.0
+605,10-03-JES-10,Bromoform,5.5504,EPA MCLG,0.0
+606,10-03-JES-13,Bromoform,5.4084,EPA MCLG,0.0
+607,10-03-JES-14,Bromoform,6.9138,EPA MCLG,0.0
+608,10-04-JES-25,Bromoform,9.4699,EPA MCLG,0.0
+609,10-10-23-JI-03,Bromoform,1.117,EPA MCLG,0.0
+610,10-13-23-JI-03,Bromoform,1.1173,EPA MCLG,0.0
+611,10-17-JES-01,Bromoform,3.7752,EPA MCLG,0.0
+612,10-17-JES-07,Bromoform,2.6352,EPA MCLG,0.0
+613,10-20-23-JI-01,Bromoform,17.0278,EPA MCLG,0.0
+614,10-20-23-JI-02,Bromoform,12.0497,EPA MCLG,0.0
+615,10-20-23-JI-05,Bromoform,8.4112,EPA MCLG,0.0
+616,10-21-23-JI-01,Bromoform,22.4247,EPA MCLG,0.0
+617,10-25-KDP-4,Bromoform,15.9329,EPA MCLG,0.0
+618,10-27-23-JI-01,Bromoform,13.9934,EPA MCLG,0.0
+619,10-27-23-JI-02,Bromoform,11.6125,EPA MCLG,0.0
+620,10-27-23-JI-03,Bromoform,13.6483,EPA MCLG,0.0
+621,10-28-JES-02,Bromoform,1.3171,EPA MCLG,0.0
+622,10-28-JES-07,Bromoform,19.8299,EPA MCLG,0.0
+623,10-28-JES-08,Bromoform,16.4524,EPA MCLG,0.0
+624,11-6-KDP-9,Bromoform,1.2311,EPA MCLG,0.0
+625,11-9-23-JI-04,Bromoform,1.6189,EPA MCLG,0.0
+626,11-9-23-JI-02,Bromoform,12.5281,EPA MCLG,0.0
+627,11-9-KDP-4,Bromoform,10.0844,EPA MCLG,0.0
+628,11-13-23-JI-14,Bromoform,9.6161,EPA MCLG,0.0
+629,11-13-23-JI-13,Bromoform,9.3389,EPA MCLG,0.0
+630,11-13-23-JI-11,Bromoform,1.4986,EPA MCLG,0.0
+631,11-17-23-JI-03,Bromoform,6.3945,EPA MCLG,0.0
+632,11-17-23-JI-01,Bromoform,9.3464,EPA MCLG,0.0
+633,11-17-23-JI-06,Bromoform,9.9314,EPA MCLG,0.0
+634,11-17-23-JI-05,Bromoform,18.2544,EPA MCLG,0.0
+635,11-18-23-JI-15,Bromoform,5.8502,EPA MCLG,0.0
+636,11-18-23-JI-12,Bromoform,7.0818,EPA MCLG,0.0
+637,11-18-23-JI-03,Bromoform,5.2447,EPA MCLG,0.0
+638,12-13-23-JI-02,Bromoform,1.1941,EPA MCLG,0.0
+639,12-13-23-JI-03,Bromoform,9.6623,EPA MCLG,0.0
+640,12-14-23-JI-01,Bromoform,16.1471,EPA MCLG,0.0
+641,12-28-23-JI-02,Bromoform,1.3992,EPA MCLG,0.0
+642,12-28-23-JI-07,Bromoform,1.3856,EPA MCLG,0.0
+643,02-02-KDP-04,Bromoform,1.3927,EPA MCLG,0.0
+644,02-13-24-JI-01,Bromoform,9.8007,EPA MCLG,0.0
+645,02-15-24-JI-01,Bromoform,3.8392,EPA MCLG,0.0
+646,02-15-24-JI-02,Bromoform,3.1567,EPA MCLG,0.0
+647,02-15-24-JI-05,Bromoform,3.7098,EPA MCLG,0.0
+648,2-22-CKS-1,Bromoform,4.6441,EPA MCLG,0.0
+649,03-11-24-JI-01,Bromoform,1.258,EPA MCLG,0.0
+650,03-11-24-02-JI,Bromoform,1.37,EPA MCLG,0.0
+651,03-20-CDS-01,Bromoform,5.1633,EPA MCLG,0.0
+652,03-20-CDS-03,Bromoform,2.8508,EPA MCLG,0.0
+653,03-20-CDS-06,Bromoform,1.3175,EPA MCLG,0.0
+654,03-20-CDS-08,Bromoform,2.4946,EPA MCLG,0.0
+655,3-20-24-JI-01,Bromoform,1.1222,EPA MCLG,0.0
+656,3-20-24-JI-15,Bromoform,2.0313,EPA MCLG,0.0
+657,4-11-24-JI-01,Bromoform,4.7779,EPA MCLG,0.0
+658,4-11-24-JI-03,Bromoform,5.8167,EPA MCLG,0.0
+659,4-11-24-JI-04,Bromoform,5.1164,EPA MCLG,0.0
+660,04.26.KDP.01,Bromoform,2.297,EPA MCLG,0.0
+661,08-02-KDP-02,Bromoform,3.8185,EPA MCLG,0.0
+662,08-01-KDP-04,Bromoform,4.1905,EPA MCLG,0.0
+663,8-29-24-Cks-5,Bromoform,3.009,EPA MCLG,0.0
+664,8-29-24-Cks-6,Bromoform,11.7454,EPA MCLG,0.0
+665,8-29-24-CKS-7,Bromoform,11.6717,EPA MCLG,0.0
+666,08-30-24-KDP-11,Bromoform,4.2734,EPA MCLG,0.0
+667,10-04-24-KDP-01,Bromoform,1.5555,EPA MCLG,0.0
+668,10-04-24-KDP-02,Bromoform,2.6771,EPA MCLG,0.0
+669,10-04-24-KDP-04,Bromoform,3.9714,EPA MCLG,0.0
+670,10-04-24-KDP-07,Bromoform,2.3946,EPA MCLG,0.0
+671,10-04-24-KDP-09,Bromoform,1.4973,EPA MCLG,0.0
+672,10-12-24-KDP-01,Bromoform,2.0155,EPA MCLG,0.0
+673,10-25-24-KDP-07,Bromoform,7.8604,EPA MCLG,0.0
+674,10-25-24-KDP-08,Bromoform,5.6672,EPA MCLG,0.0
+675,10-25-24-KDP-09,Bromoform,4.9341,EPA MCLG,0.0
+676,10-25-24-KDP-10,Bromoform,6.8983,EPA MCLG,0.0
+677,8-30-23-kellie-3,Total Trihalomethanes,95.2372,EPA MCL,80.0
+678,09-19-KDP-1,Total Trihalomethanes,80.59530000000001,EPA MCL,80.0
+679,09-22-KDP-7,Total Trihalomethanes,83.92790000000001,EPA MCL,80.0
+680,10-10-23-JI-02,Total Trihalomethanes,88.7497,EPA MCL,80.0
+681,10-18-KDP-2,Total Trihalomethanes,92.64320000000001,EPA MCL,80.0
+682,10-21-23-JI-01,Total Trihalomethanes,81.4036,EPA MCL,80.0
+683,8-29-24-Cks-5,Total Trihalomethanes,80.00999999999999,EPA MCL,80.0
+684,8-29-24-Cks-6,Total Trihalomethanes,83.2962,EPA MCL,80.0
+685,8-29-24-CKS-7,Total Trihalomethanes,84.6472,EPA MCL,80.0
