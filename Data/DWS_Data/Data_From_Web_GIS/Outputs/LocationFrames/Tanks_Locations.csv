@@ -1,63 +1,63 @@
-id,LOCATION,source,sample_date,result,X,Y
-Waipuka Tank,"Lahainaluna Road, Lahaina",tank,2023-08-14,0,-156.65984055196344,20.885900641324344
-Waipuka Tank,"Lahainaluna Road, Lahaina",tank,2023-08-16,0,-156.65984055196344,20.885900641324344
-Waipuka Tank,"Lahainaluna Road, Lahaina",tank,2023-08-30,0,-156.65984055196344,20.885900641324344
-Waipuka Tank,"Lahainaluna Road, Lahaina",tank,2023-08-30,0,-156.65984055196344,20.885900641324344
-Waipuka Tank,"Lahainaluna Road, Lahaina",tank,2023-09-12,0,-156.65984055196344,20.885900641324344
-Kanaha Tk,,tank,2023-08-14,0,-156.6556838944302,20.892338139433832
-Kanaha Tk,,tank,2023-08-16,0,-156.6556838944302,20.892338139433832
-Kanaha Tk,,tank,2023-08-30,0,-156.6556838944302,20.892338139433832
-Kanaha Tk,,tank,2023-08-30,0,-156.6556838944302,20.892338139433832
-Kanaha Tk,,tank,2023-09-12,0,-156.6556838944302,20.892338139433832
-Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,2023-08-14,0,-156.65511768863072,20.890611325850013
-Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,2023-08-16,0,-156.65511768863072,20.890611325850013
-Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,2023-08-30,0,-156.65511768863072,20.890611325850013
-Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,2023-08-30,0,-156.65511768863072,20.890611325850013
-Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,2023-09-12,0,-156.65511768863072,20.890611325850013
-Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,2023-09-12,0,-156.65511768863072,20.890611325850013
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-08-14,0,-156.27470863574428,20.79846119584311
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-08-16,0,-156.27470863574428,20.79846119584311
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-08-24,0,-156.27470863574428,20.79846119584311
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-08-29,0,-156.27470863574428,20.79846119584311
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-09-02,0,-156.27470863574428,20.79846119584311
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-09-06,0,-156.27470863574428,20.79846119584311
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-09-06,0,-156.27470863574428,20.79846119584311
-Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,2023-09-06,0,-156.27470863574428,20.79846119584311
-Mahinahina Water Treatment Plant,Lahaina,tank,2023-08-14,0,-156.65822732691188,20.949220683532996
-Mahinahina Water Treatment Plant,Lahaina,tank,2023-08-16,0,-156.65822732691188,20.949220683532996
-Mahinahina Water Treatment Plant,Lahaina,tank,2023-09-12,0,-156.65822732691188,20.949220683532996
-Mahinahina Water Treatment Plant,Lahaina,tank,2023-09-12,0,-156.65822732691188,20.949220683532996
-"NAPILI A, B, C HONOKOHAU A, B CHLORINATOR",NAPILI,tank,2023-08-14,0,-156.64344372993895,20.973790910592733
-"NAPILI A, B, C HONOKOHAU A, B CHLORINATOR",NAPILI,tank,2023-08-16,0,-156.64344372993895,20.973790910592733
-"NAPILI A, B, C HONOKOHAU A, B CHLORINATOR",NAPILI,tank,2023-09-12,0,-156.64344372993895,20.973790910592733
-Kamaole Tank,"Kamaole Road, Kula",tank,2023-08-24,0,-156.36373102949239,20.684379330456704
-Kamaole Tank,"Kamaole Road, Kula",tank,2023-08-27,0,-156.36373102949239,20.684379330456704
-Kamaole Tank,"Kamaole Road, Kula",tank,2023-08-27,0,-156.36373102949239,20.684379330456704
-Kamaole Tank,"Kamaole Road, Kula",tank,2023-08-30,0,-156.36373102949239,20.684379330456704
-Kamaole Tank,"Kamaole Road, Kula",tank,2023-09-02,0,-156.36373102949239,20.684379330456704
-Kanaio Tank,"Kanaio Road, Kula",tank,2023-08-24,0,-156.36913697788765,20.629139558598165
-Kanaio Tank,"Kanaio Road, Kula",tank,2023-08-27,0,-156.36913697788765,20.629139558598165
-Kanaio Tank,"Kanaio Road, Kula",tank,2023-08-27,0,-156.36913697788765,20.629139558598165
-Kanaio Tank,"Kanaio Road, Kula",tank,2023-08-30,0,-156.36913697788765,20.629139558598165
-Kanaio Tank,"Kanaio Road, Kula",tank,2023-09-02,0,-156.36913697788765,20.629139558598165
-Kanaio Tank,"Kanaio Road, Kula",tank,2023-09-06,0,-156.36913697788765,20.629139558598165
-Omaopio Tank,Kula,tank,2023-08-24,0,-156.29478216756726,20.776696780260206
-Omaopio Tank,Kula,tank,2023-08-27,0,-156.29478216756726,20.776696780260206
-Omaopio Tank,Kula,tank,2023-08-27,0,-156.29478216756726,20.776696780260206
-Omaopio Tank,Kula,tank,2023-08-30,0,-156.29478216756726,20.776696780260206
-Omaopio Tank,Kula,tank,2023-09-02,0,-156.29478216756726,20.776696780260206
-Waiohuli Tank,"Polipoli Road, Kula",tank,2023-08-24,0,-156.3402971646507,20.711372476702824
-Waiohuli Tank,"Polipoli Road, Kula",tank,2023-08-27,0,-156.3402971646507,20.711372476702824
-Waiohuli Tank,"Polipoli Road, Kula",tank,2023-08-27,0,-156.3402971646507,20.711372476702824
-Waiohuli Tank,"Polipoli Road, Kula",tank,2023-08-30,0,-156.3402971646507,20.711372476702824
-Waiohuli Tank,"Polipoli Road, Kula",tank,2023-09-02,0,-156.3402971646507,20.711372476702824
-Waiohuli Tank,"Polipoli Road, Kula",tank,2023-09-06,0,-156.3402971646507,20.711372476702824
-Piiholo WTP,,tank,2023-09-02,0,-156.27402039368118,20.83097910410783
-Piiholo WTP,,tank,2023-09-13,0,-156.27402039368118,20.83097910410783
-Piiholo WTP,,tank,2023-09-13,0,-156.27402039368118,20.83097910410783
-Upper Kimo Tank (aka Nagamatsu Tank),"Upper Kimo Dr., Kula",tank,2023-09-02,0,-156.3006794898647,20.77813907176966
-Upper Kimo Tank (aka Nagamatsu Tank),"Upper Kimo Dr., Kula",tank,2023-09-13,0,-156.3006794898647,20.77813907176966
-Middle Kimo Tank ,,tank,2023-09-13,0,-156.30810263489812,20.781327693565327
-Kulamanu Tank,,tank,2023-09-13,0,-156.30802128525366,20.781536026049654
-Kula Kai Tank,,tank,2023-09-13,0,-156.31379724165288,20.789746940551765
-Lower Kula Booster,,tank,2023-09-13,0,-156.31375479779066,20.789528699308374
+id,LOCATION,source,region,sample_date,result,X,Y
+Waipuka Tank,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-14,0,-156.65984055196344,20.885900641324344
+Waipuka Tank,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-16,0,-156.65984055196344,20.885900641324344
+Waipuka Tank,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-30,0,-156.65984055196344,20.885900641324344
+Waipuka Tank,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-30,0,-156.65984055196344,20.885900641324344
+Waipuka Tank,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-09-12,0,-156.65984055196344,20.885900641324344
+Kanaha Tk,,tank,Lahaina,2023-08-14,0,-156.6556838944302,20.892338139433832
+Kanaha Tk,,tank,Lahaina,2023-08-16,0,-156.6556838944302,20.892338139433832
+Kanaha Tk,,tank,Lahaina,2023-08-30,0,-156.6556838944302,20.892338139433832
+Kanaha Tk,,tank,Lahaina,2023-08-30,0,-156.6556838944302,20.892338139433832
+Kanaha Tk,,tank,Lahaina,2023-09-12,0,-156.6556838944302,20.892338139433832
+Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-14,0,-156.65511768863072,20.890611325850013
+Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-16,0,-156.65511768863072,20.890611325850013
+Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-30,0,-156.65511768863072,20.890611325850013
+Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-08-30,0,-156.65511768863072,20.890611325850013
+Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-09-12,0,-156.65511768863072,20.890611325850013
+Lahaina Water Treatment Plant,"Lahainaluna Road, Lahaina",tank,Lahaina,2023-09-12,0,-156.65511768863072,20.890611325850013
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-08-14,0,-156.27470863574428,20.79846119584311
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-08-16,0,-156.27470863574428,20.79846119584311
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-08-24,0,-156.27470863574428,20.79846119584311
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-08-29,0,-156.27470863574428,20.79846119584311
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-09-02,0,-156.27470863574428,20.79846119584311
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-09-06,0,-156.27470863574428,20.79846119584311
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-09-06,0,-156.27470863574428,20.79846119584311
+Upper Kula Treatment Plant (Olinda WTP) - multiple test locations,"Olinda rd., Makawao",tank,Kula,2023-09-06,0,-156.27470863574428,20.79846119584311
+Mahinahina Water Treatment Plant,Lahaina,tank,Lahaina,2023-08-14,0,-156.65822732691188,20.949220683532996
+Mahinahina Water Treatment Plant,Lahaina,tank,Lahaina,2023-08-16,0,-156.65822732691188,20.949220683532996
+Mahinahina Water Treatment Plant,Lahaina,tank,Lahaina,2023-09-12,0,-156.65822732691188,20.949220683532996
+Mahinahina Water Treatment Plant,Lahaina,tank,Lahaina,2023-09-12,0,-156.65822732691188,20.949220683532996
+"NAPILI A, B, C HONOKOHAU A, B CHLORINATOR",NAPILI,tank,Lahaina,2023-08-14,0,-156.64344372993895,20.973790910592733
+"NAPILI A, B, C HONOKOHAU A, B CHLORINATOR",NAPILI,tank,Lahaina,2023-08-16,0,-156.64344372993895,20.973790910592733
+"NAPILI A, B, C HONOKOHAU A, B CHLORINATOR",NAPILI,tank,Lahaina,2023-09-12,0,-156.64344372993895,20.973790910592733
+Kamaole Tank,"Kamaole Road, Kula",tank,Kula,2023-08-24,0,-156.36373102949239,20.684379330456704
+Kamaole Tank,"Kamaole Road, Kula",tank,Kula,2023-08-27,0,-156.36373102949239,20.684379330456704
+Kamaole Tank,"Kamaole Road, Kula",tank,Kula,2023-08-27,0,-156.36373102949239,20.684379330456704
+Kamaole Tank,"Kamaole Road, Kula",tank,Kula,2023-08-30,0,-156.36373102949239,20.684379330456704
+Kamaole Tank,"Kamaole Road, Kula",tank,Kula,2023-09-02,0,-156.36373102949239,20.684379330456704
+Kanaio Tank,"Kanaio Road, Kula",tank,Kula,2023-08-24,0,-156.36913697788765,20.629139558598165
+Kanaio Tank,"Kanaio Road, Kula",tank,Kula,2023-08-27,0,-156.36913697788765,20.629139558598165
+Kanaio Tank,"Kanaio Road, Kula",tank,Kula,2023-08-27,0,-156.36913697788765,20.629139558598165
+Kanaio Tank,"Kanaio Road, Kula",tank,Kula,2023-08-30,0,-156.36913697788765,20.629139558598165
+Kanaio Tank,"Kanaio Road, Kula",tank,Kula,2023-09-02,0,-156.36913697788765,20.629139558598165
+Kanaio Tank,"Kanaio Road, Kula",tank,Kula,2023-09-06,0,-156.36913697788765,20.629139558598165
+Omaopio Tank,Kula,tank,Kula,2023-08-24,0,-156.29478216756726,20.776696780260206
+Omaopio Tank,Kula,tank,Kula,2023-08-27,0,-156.29478216756726,20.776696780260206
+Omaopio Tank,Kula,tank,Kula,2023-08-27,0,-156.29478216756726,20.776696780260206
+Omaopio Tank,Kula,tank,Kula,2023-08-30,0,-156.29478216756726,20.776696780260206
+Omaopio Tank,Kula,tank,Kula,2023-09-02,0,-156.29478216756726,20.776696780260206
+Waiohuli Tank,"Polipoli Road, Kula",tank,Kula,2023-08-24,0,-156.3402971646507,20.711372476702824
+Waiohuli Tank,"Polipoli Road, Kula",tank,Kula,2023-08-27,0,-156.3402971646507,20.711372476702824
+Waiohuli Tank,"Polipoli Road, Kula",tank,Kula,2023-08-27,0,-156.3402971646507,20.711372476702824
+Waiohuli Tank,"Polipoli Road, Kula",tank,Kula,2023-08-30,0,-156.3402971646507,20.711372476702824
+Waiohuli Tank,"Polipoli Road, Kula",tank,Kula,2023-09-02,0,-156.3402971646507,20.711372476702824
+Waiohuli Tank,"Polipoli Road, Kula",tank,Kula,2023-09-06,0,-156.3402971646507,20.711372476702824
+Piiholo WTP,,tank,Kula,2023-09-02,0,-156.27402039368118,20.83097910410783
+Piiholo WTP,,tank,Kula,2023-09-13,0,-156.27402039368118,20.83097910410783
+Piiholo WTP,,tank,Kula,2023-09-13,0,-156.27402039368118,20.83097910410783
+Upper Kimo Tank (aka Nagamatsu Tank),"Upper Kimo Dr., Kula",tank,Kula,2023-09-02,0,-156.3006794898647,20.77813907176966
+Upper Kimo Tank (aka Nagamatsu Tank),"Upper Kimo Dr., Kula",tank,Kula,2023-09-13,0,-156.3006794898647,20.77813907176966
+Middle Kimo Tank ,,tank,Kula,2023-09-13,0,-156.30810263489812,20.781327693565327
+Kulamanu Tank,,tank,Kula,2023-09-13,0,-156.30802128525366,20.781536026049654
+Kula Kai Tank,,tank,Kula,2023-09-13,0,-156.31379724165288,20.789746940551765
+Lower Kula Booster,,tank,Kula,2023-09-13,0,-156.31375479779066,20.789528699308374

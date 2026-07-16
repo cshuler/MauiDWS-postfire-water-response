@@ -1,5 +1,5 @@
-id,LOCATION,source,sample_date,benzene_result,X,Y
-192,"Kaniau Road, Lahaina",hydrant,2023-08-16,0.22,-156.68142444785516,20.89927343173994
-57,"Kulalani Drive, Kula",hydrant,2023-08-18,trace,-156.30822094859417,20.774362006767205
-446,"Komo Mai Street, Lahaina",hydrant,2023-08-20,0.88,-156.6724039176224,20.884018379460105
-414,"Anuenue Place, Kula",hydrant,2023-08-27,0.72,-156.31101231326016,20.776626294522007
+id,LOCATION,source,region,sample_date,benzene_result,X,Y
+192,"Kaniau Road, Lahaina",hydrant,Lahaina,2023-08-16,0.22,-156.68142444785516,20.89927343173994
+57,"Kulalani Drive, Kula",hydrant,Kula,2023-08-18,trace,-156.30822094859417,20.774362006767205
+446,"Komo Mai Street, Lahaina",hydrant,Lahaina,2023-08-20,0.88,-156.6724039176224,20.884018379460105
+414,"Anuenue Place, Kula",hydrant,Kula,2023-08-27,0.72,-156.31101231326016,20.776626294522007

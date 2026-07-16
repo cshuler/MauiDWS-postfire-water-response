@@ -1,5 +1,5 @@
-id,LOCATION,source,sample_date,ethylbenzene_result,X,Y
-192,"Kaniau Road, Lahaina",hydrant,2023-08-14,trace,-156.68142444785516,20.89927343173994
-192,"Kaniau Road, Lahaina",hydrant,2023-08-16,,-156.68142444785516,20.89927343173994
-446,"Komo Mai Street, Lahaina",hydrant,2023-08-20,1.9,-156.6724039176224,20.884018379460105
-446,"Komo Mai Street, Lahaina",hydrant,2023-08-23,0.51,-156.6724039176224,20.884018379460105
+id,LOCATION,source,region,sample_date,ethylbenzene_result,X,Y
+192,"Kaniau Road, Lahaina",hydrant,Lahaina,2023-08-14,trace,-156.68142444785516,20.89927343173994
+192,"Kaniau Road, Lahaina",hydrant,Lahaina,2023-08-16,,-156.68142444785516,20.89927343173994
+446,"Komo Mai Street, Lahaina",hydrant,Lahaina,2023-08-20,1.9,-156.6724039176224,20.884018379460105
+446,"Komo Mai Street, Lahaina",hydrant,Lahaina,2023-08-23,0.51,-156.6724039176224,20.884018379460105
