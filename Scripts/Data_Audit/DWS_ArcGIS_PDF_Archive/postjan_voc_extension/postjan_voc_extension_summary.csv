@@ -1,0 +1,15 @@
+﻿metric,value
+Alemarie original rows,20801
+Alemarie cutoff date,2024-01-26
+Raw post-cutoff ArcGIS VOC entries,1250
+Actual post-cutoff VOC samples after deduplication,1246
+Duplicate ArcGIS entries collapsed,4
+Post-cutoff first VOC sample date,2024-02-13
+Post-cutoff last VOC sample date,2024-06-10
+Samples with one or more reported VOC detections,247
+Samples represented as all-NA/ND 24-analyte panels,999
+24-analyte extension rows generated,29904
+Detected analyte rows including derived total xylenes,333
+"Derived Xylenes, Total rows",8
+Samples with a non-empty automatic parse note,1
+Extended dataset total rows,50705

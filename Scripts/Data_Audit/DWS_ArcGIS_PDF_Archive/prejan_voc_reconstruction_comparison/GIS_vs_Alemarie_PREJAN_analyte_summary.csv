@@ -1,0 +1,25 @@
+﻿analyte,gis_total_reconstructed_samples,gis_detected_samples,gis_max_ugL,alemarie_raw_rows,alemarie_raw_detected_rows,alemarie_unique_lab_ids,alemarie_unique_lab_ids_detected,alemarie_max_ugL,detection_count_difference_GIS_minus_Alemarie_unique_IDs
+"1,2,4-Trichlorobenzene",717,0,NA,723,0,695,0,NA,0
+"cis-1,2-Dichloroethylene",717,0,NA,723,0,695,0,NA,0
+"1,2,3-Trichloropropane",717,0,NA,723,0,695,0,NA,0
+"Xylenes, Total",717,9,1.7,723,16,695,13,1.7,-4
+"m,p-Xylenes",717,6,2.4,723,8,695,8,1.1,-2
+Dichloromethane,717,74,3.9,723,76,695,76,3.9,-2
+o-Dichlorobenzene,717,0,NA,723,0,695,0,NA,0
+p-Dichlorobenzene,717,0,NA,723,0,695,0,NA,0
+Vinyl Chloride (VC),717,0,NA,723,0,695,0,NA,0
+"1,1-Dichloroethene",717,0,NA,723,0,695,0,NA,0
+"trans-1,2-Dichloroethylene",717,0,NA,723,0,695,0,NA,0
+"1,2-Dichloroethane",717,0,NA,723,0,695,0,NA,0
+"1,1,1-Trichloroethane",717,0,NA,723,0,695,0,NA,0
+Carbon tetrachloride,717,0,NA,723,0,695,0,NA,0
+"1,2-Dichloropropane",717,0,NA,723,0,695,0,NA,0
+Trichloroethylene,717,0,NA,723,0,695,0,NA,0
+"1,1,2-Trichloroethane",717,0,NA,723,0,695,0,NA,0
+Tetrachloroethylene,717,0,NA,723,0,695,0,NA,0
+Chlorobenzene,717,0,NA,723,0,695,0,NA,0
+Benzene,717,49,43.0,723,64,695,52,43.0,-3
+Toluene,717,29,25.0,723,34,695,31,25.0,-2
+Ethylbenzene,717,5,1.9,723,5,695,5,1.9,0
+Styrene,717,2,1.8,723,1,695,1,1.2,1
+o-Xylene,717,2,0.56,723,3,695,3,0.56,-1

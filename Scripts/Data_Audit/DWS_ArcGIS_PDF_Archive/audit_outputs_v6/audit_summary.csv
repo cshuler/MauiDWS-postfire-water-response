@@ -1,0 +1,30 @@
+metric,value
+ArcGIS feature locations,1485
+ArcGIS attachment records,3393
+Selected PDF attachment instances,3390
+Valid PDF attachment instances found locally,3390
+Unique PDF documents by SHA-256,588
+PDFs recovered through empty-incremental-xref repair,31
+PDFs recovered through ArcPy normalization,0
+PDFs with final extraction errors,0
+PDFs with little or no embedded text,2
+PDFs with legacy glyph-name text decoded,119
+Pages with legacy glyph-name text decoded,1149
+Unique feature-document attachment relationships,3386
+ArcGIS sample-count total from feature attributes,3283
+ArcGIS sample-date result records parsed,3303
+Inferred sample count represented by ArcGIS result records,3274
+Features with reported-count versus inferred-result-count discrepancies,27
+ArcGIS result records with exact sample-ID document support,2737
+ArcGIS result records with revision-equivalent sample-ID support,5
+ArcGIS result records with probable corrected 80-/380- sample-ID support,0
+ArcGIS result records with same-page probable point/date support,55
+ArcGIS result records with same-page probable location/date support,174
+ArcGIS result records requiring manual review or weak support,332
+Distinct laboratory-assigned sample identifiers in master,3193
+Weck laboratory sample identifiers in master,208
+Audit exception rows,835
+All reported non-ND / exceedance ArcGIS result records,657
+Manuscript VOC-priority result records excluding DCM-only,169
+DCM review result records,231
+High-priority unique documents,271

@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-07-27T16:17:51.851025+00:00",
+  "service_url": "https://services3.arcgis.com/fsrDo0QMPlK9CkZD/arcgis/rest/services/SAMPLES/FeatureServer",
+  "output_directory": "C:\\Users\\cks\\Desktop\\GitRepos\\MauiDWS-postfire-water-response\\Scripts\\Data_Audit\\DWS_ArcGIS_PDF_Archive",
+  "selected_layers": [
+    0,
+    1,
+    2
+  ],
+  "total_features": 1485,
+  "total_attachments": 3393,
+  "status_counts": {
+    "downloaded": 3390,
+    "non_pdf_skipped": 3
+  }
+}

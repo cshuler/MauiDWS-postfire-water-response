@@ -1,0 +1,24 @@
+﻿metric,value
+GIS reconstructed VOC samples,717
+GIS reconstructed samples with explicit lab/sample ID,449
+GIS reconstructed samples with no reported lab ID,268
+GIS duplicate identified entries collapsed,7
+GIS first reconstructed VOC date,2023-08-14
+GIS last reconstructed VOC date,2024-01-26
+GIS samples with one or more VOC detections,136
+Alemarie unique Method 524.2 lab sample IDs,695
+Directly overlapping GIS/Alemarie lab IDs,358
+GIS explicit lab IDs absent from Alemarie,91
+Alemarie IDs not directly matched to a GIS ID,337
+Direct sample-analyte rows compared,10776
+Direct sample-analyte rows exact result match,8586
+Direct sample-analyte exact result match percent including GIS-only IDs,79.67706013363029
+Direct sample-analyte rows present in both datasets,8592
+Exact result match percent among rows present in both datasets,99.93016759776536
+GIS benzene detected samples,49
+Alemarie benzene raw detected rows,64
+Alemarie benzene unique lab IDs detected,52
+GIS benzene samples >5 ug/L,8
+Alemarie benzene unique lab IDs >5 ug/L,12
+GIS maximum benzene ug/L,43.0
+Alemarie maximum benzene ug/L,43.0
